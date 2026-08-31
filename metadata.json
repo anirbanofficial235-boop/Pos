@@ -1,0 +1,6 @@
+{
+  "name": "The Addabaj Cafe POS",
+  "description": "The Addabaj Cafe - Clean, warm, offline-first Point of Sale & Kitchen Terminal",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
